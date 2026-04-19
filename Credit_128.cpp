@@ -2,8 +2,8 @@
 using namespace std; // header
 
 int main() {
-    int hargaHp;
-    int dp;
+    long long hargaHp;
+    long long dp;
     float sukuB = 0;
     int Badmin = 0;
     string kategori;
@@ -80,7 +80,7 @@ int main() {
 
         if (bulan % 3 != 0) 
         cout << "Input tidak valid! Tenor harus kelipatan 3\n";
-    } while (bulan % 3 != 0);
+    } while (bulan <= 0 || bulan % 3 != 0);
 
     long long pokokPj = (hargaHp - dp) + Badmin;
     long long totbung = pokokPj * (sukuB / 100.0) * bulan;
